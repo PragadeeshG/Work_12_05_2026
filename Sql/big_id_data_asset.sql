@@ -1,0 +1,15 @@
+create table if not exists big_id_data_asset(
+asset_id bigint not null,
+asset_name varchar(255) null,
+asset_type varchar(255) null,
+data_source_name varchar(255) null,
+source_system varchar(255) null,
+domain_name varchar(255) null,
+owner_name varchar(255) null,
+sensitivity_category varchar(255) null,
+classification_tag varchar(255) null,
+policy_name varchar(255) null,
+risk_score varchar(255) null,
+retention_category varchar(255) null,
+last_scanned_date varchar(255) null,
+constraint big_id_data_asset_pk primary key(asset_id));
